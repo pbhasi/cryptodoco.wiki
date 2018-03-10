@@ -3,3 +3,5 @@ The Caesar Cipher essentially involves substituting every alphabet in the plain 
 Caesar ciphers is a kind of Shift cipher. It can be mathematically represented as 
 
 ![](https://github.com/pbhasi/cryptodoco/blob/master/caesar.gif)
+
+No substitution happens when k is 0 and k is 26
