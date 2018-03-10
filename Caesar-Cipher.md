@@ -2,4 +2,4 @@ The Caesar Cipher essentially involves substituting every alphabet in the plain 
 
 Caesar ciphers is a kind of Shift cipher. It can be mathematically represented as 
 
-![](https://latex.codecogs.com/gif.latex?C%20%5Cequiv%20P%20&plus;%20k%20%5Cmod%2026)
+![](https://github.com/pbhasi/cryptodoco/blob/master/caesar.gif)
